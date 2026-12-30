@@ -1,0 +1,7 @@
+*.msh
+*.cas*
+*.dat.h5
+*.trn
+*.log
+cleanup-fluent-*
+*.out

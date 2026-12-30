@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the preprint."
+title: "Gurney Flap Lift Increment and Boundary-Layer Scaling"
+authors:
+  - family-names: Fawwad
+    given-names: Muhammad Azfar
+    orcid: "https://orcid.org/0009-0003-3320-2215"
+doi: 10.5281/zenodo.25782467
+date-released: 2026-12-30
