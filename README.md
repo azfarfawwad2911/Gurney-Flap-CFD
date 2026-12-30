@@ -1,6 +1,6 @@
 # Gurney flap lift increment and boundary-layer scaling
 
-Code and figures for the preprint *Gurney Flap Lift Increment and Boundary-Layer Scaling: RANS on a NACA 0012 and a Pre-registered Test on a NACA 4412* ([doi:10.5281/zenodo.25782467](https://doi.org/10.5281/zenodo.25782467)). The preprint is not peer reviewed.
+Code and figures for the preprint *Gurney Flap Lift Increment and Boundary-Layer Scaling: RANS on a NACA 0012 and a Pre-registered Test on a NACA 4412* ([doi:10.5281/zenodo.25782467](https://doi.org/10.5281/zenodo.25782467)).
 
 ## Motivation and problem
 Gurney flap height is usually scaled by chord. An older suggestion scales it by the trailing-edge boundary-layer thickness δ99. The question here is which one predicts the lift increment across Reynolds number.
